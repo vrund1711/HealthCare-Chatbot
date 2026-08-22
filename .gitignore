@@ -1,2 +1,10 @@
 .env
 __pycache__/
+*.pyc
+.venv/
+venv/
+uploads/
+data/faiss/*.index
+data/faiss/*.npy
+data/faiss/chunks.json
+data/faiss/manifest.json

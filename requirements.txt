@@ -3,3 +3,9 @@ groq
 werkzeug
 PyPDF2
 python-docx
+waitress
+python-dotenv
+pymongo
+numpy
+sentence-transformers
+faiss-cpu
